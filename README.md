@@ -239,10 +239,6 @@ Set `mani.html` as the entry page or consider renaming it to `index.html` for a 
 
 No license file is currently included in this repository. Until a license is added, the repository should be considered unlicensed. If you plan to reuse or redistribute this project, obtain permission from the repository owner or add an appropriate open-source license with the owner's approval.
 
-## Author
-
-Created and maintained by **[thevishalguy](https://github.com/thevishalguy)**.
-
 ## Acknowledgments
 
 Thanks to all contributors and sources that support the idea of cleaner, healthier, and more environmentally responsible cities. The included photographs and visual assets are intended to reinforce the project's environmental message.
